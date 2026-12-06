@@ -1,0 +1,31 @@
+name: Stats cards
+
+# Draws assets/generated/{stats,langs,activity}.svg from the GitHub API.
+on:
+  schedule:
+    - cron: "29 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/build_stats.py", ".github/workflows/stats.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/build_stats.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Commit
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add assets/generated
+          git diff --cached --quiet || git commit -m "chore: refresh stats cards"
+          git pull --rebase && git push

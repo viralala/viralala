@@ -137,12 +137,12 @@ I'm **Viral**, a second-year Computer Engineering student at **Vishwakarma Insti
 
 <div align="center">
 
-<a href="https://github.com/viralala?tab=repositories"><img height="170" src="https://github-readme-stats.vercel.app/api?username=viralala&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0B1028&title_color=EC8DB5&icon_color=6B95E8&text_color=FBF7F2&border_color=2A3470&ring_color=EC8DB5&custom_title=Viral's%20GitHub%20stats" alt="GitHub stats"/></a>
-<a href="https://github.com/viralala?tab=repositories"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=viralala&layout=compact&langs_count=8&bg_color=0B1028&title_color=EC8DB5&text_color=FBF7F2&border_color=2A3470" alt="Most used languages"/></a>
+<a href="https://github.com/viralala?tab=repositories"><img width="49%" src="assets/generated/stats.svg" alt="GitHub stats"/></a>
+<a href="https://github.com/viralala?tab=repositories"><img width="49%" src="assets/generated/langs.svg" alt="Most used languages"/></a>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=viralala&background=0B1028&border=2A3470&stroke=2A3470&ring=EC8DB5&fire=EC8DB5&currStreakNum=FBF7F2&sideNums=FBF7F2&currStreakLabel=EC8DB5&sideLabels=A9C4F5&dates=6B95E8" alt="Contribution streak"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=viralala&bg_color=0B1028&color=A9C4F5&line=EC8DB5&point=FBF7F2&area=true&area_color=EC8DB5&hide_border=false&border_color=2A3470&radius=14&custom_title=Contributions%20over%20the%20last%2031%20days" alt="Contribution activity graph"/>
+<img width="100%" src="assets/generated/activity.svg" alt="Contribution activity graph"/>
 
 **My contribution calendar, as a city** 🏙️<br/>
 <img width="100%" src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar"/>
