@@ -28,21 +28,6 @@
 
 I'm **Viral**, a second-year Computer Engineering student at **Vishwakarma Institute of Technology, Pune**, and I care about how software *feels*. Most days that means **creative frontends** (React, Next.js, GSAP, hand-written WebGL). Other days it means the **backend** and the **models** that make them worth using.
 
-```ts
-const viral = {
-  base:      "Pune, Maharashtra 🇮🇳",
-  studying:  "B.Tech Computer Engineering @ VIT Pune (2025 → 2029)",
-  frontend:  ["React", "Next.js", "GSAP", "Framer Motion", "Three.js", "WebGL"],
-  backend:   ["Node", "Express", "FastAPI", "PostgreSQL", "Supabase", "Firebase"],
-  ai:        ["Gemini API", "Claude API", "scikit-learn", "YOLO", "MediaPipe"],
-  mobile:    ["Flutter", "Capacitor PWAs"],
-  shipped:   "CESAC → 2,400+ students, 11,000+ records, 2,00,000+ views",
-  podiums:   ["Incubex '26 · 1st Runner-Up", "CODEAMBLE 2026 · 2nd Runner-Up"],
-  speaks:    ["English", "हिंदी", "मराठी"],
-  mascot:    "Mor 🦚 (he walks along the bottom of my portfolio)",
-};
-```
-
 <img src="assets/h-now.svg" alt="02 · what I'm looking for" width="100%"/>
 
 > [!TIP]
@@ -61,23 +46,7 @@ const viral = {
 <img src="assets/wins.svg" alt="First Runner-Up at Incubex 26 (MIT-WPU, Pune) and Second Runner-Up at CODEAMBLE 2026 (3rd of 250+ teams)" width="100%"/>
 </div>
 
-| 🏆 | Event | Result | Project |
-|:-:|---|---|---|
-| 🥈 | **Incubex '26** · MIT World Peace University, Pune | **First Runner-Up** | [Patient-Tap](https://www.patient-tap.shop): an offline-first NFC emergency medical ID, AES-256-GCM in 504 bytes |
-| 🥉 | **CODEAMBLE 2026** · national 24-hour hackathon, Kharghar, Navi Mumbai | **Second Runner-Up** (3rd of 250+ teams) | Patient-Tap: my first offline hackathon and first podium |
-| 🚀 | **Smart India Hackathon 2026** | Two problem statements (26057, 26167) | [AbyssGuard](https://abyssguard.vercel.app) and [SatQuery](https://satquery-delta.vercel.app) with Team TMS<3 |
-| 🧩 | Pixathon · GDG Pune Build with Gemini · CBL-05 | Built and shipped | [Taral](https://taral-beta.vercel.app), [Puneri Saarthi](https://github.com/viralala/puneri-saarthi), [Sigil](https://github.com/viralala/sigil) |
-
-<img src="assets/h-research.svg" alt="04 · research and deep dives" width="100%"/>
-
-| | Topic | Where | What it does |
-|:-:|---|---|---|
-| 🌊 | **[AbyssGuard](https://github.com/viralala/AbyssGuard)**: marine debris from side-scan sonar | SIH 2026 · PS 26057 (MoES / NIOT) | Turns raw sonar logs into geotagged, confidence-scored hazard reports, with physics filters after a YOLO11-seg detector, built to run on the vehicle with no cloud link |
-| 🛰️ | **[SatQuery](https://github.com/viralala/SatQuery)**: vision-language remote sensing | SIH 2026 · PS 26167 (ISRO) | Ask Earth in plain language over optical, SAR or two-date imagery; the query decides the pipeline |
-| 🧬 | **[Immunis](https://github.com/viralala/Immunis)**: adversarial training against payment fraud | Independent research | Generates GenAI payment fraud that hasn't happened yet, then a red agent evolves against the live detector until the model wins |
-| 🔐 | **[FingerVault](https://github.com/viralala/FingerVault)**: privacy-first biometric records | Group 17 · guided by Dr. Rahul Diwate | A nine-stage scan pipeline (spoofs, worn ridges), role-based views and incident-bound emergency disclosure |
-
-<img src="assets/h-impact.svg" alt="05 · shipped to real users" width="100%"/>
+<img src="assets/h-impact.svg" alt="04 · shipped to real users" width="100%"/>
 
 <div align="center">
 <a href="https://www.cesac.in"><img src="assets/impact.svg" alt="CESAC, live at cesac.in: 2,400+ students registered, 11,000+ records submitted, 2,00,000+ page views" width="100%"/></a>
@@ -85,7 +54,7 @@ const viral = {
 
 **[CESAC](https://www.cesac.in)** is the platform for VIT Pune's Computer Engineering Student Activities Committee. Students submit certifications, events, competitions, internships, patents and publications, and faculty verify them. **I built the frontend, the backend and the database.**
 
-<img src="assets/h-projects.svg" alt="06 · selected work" width="100%"/>
+<img src="assets/h-projects.svg" alt="05 · selected work" width="100%"/>
 
 <table>
 <tr>
@@ -100,45 +69,16 @@ const viral = {
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ [Sigil](https://www.sigil-vk.online)
-*Verify degrees and resumes by signature, not by phone call.* Issuer-signed proofs that anyone can check instantly, in English, Hindi and Marathi.
+### 🧩 [Riddle Me This](https://repotemp-taupe.vercel.app) ⭐ 14
+*Three packs. Three lives. One chance.* NLP answer matching, Firebase leaderboards and an AI riddle generator.
 
-`Next.js` `TypeScript` `Supabase` `Postgres RLS`
-<br/>[🌐 Live](https://www.sigil-vk.online) · [💻 Code](https://github.com/viralala/sigil)
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 💳 [Pathway](https://pathway-credit-recourse.vercel.app)
-*A loan rejection should be a roadmap.* Explainable reason codes, the smallest set of changes that flips the decision, and 400 simulated futures that estimate when approval comes.
-
-`Next.js 16` `React 19` `Tailwind 4` `Vitest`
-<br/>[🌐 Live](https://pathway-credit-recourse.vercel.app) · [💻 Code](https://github.com/viralala/pathway-credit-recourse)
-
-</td>
-<td valign="top">
-
-### 🚇 [Puneri Saarthi](https://github.com/viralala/puneri-saarthi)
-*Point your phone at anything on your commute and ask out loud in Marathi.* A door-to-door plan for Pune Metro's last mile.
-
-`Gemini` `Cloud Run` `Marathi · Hindi · English`
-<br/>[💻 Code](https://github.com/viralala/puneri-saarthi)
+`Python` `Flask` `Firebase` `NLP`
+<br/>[🌐 Live](https://repotemp-taupe.vercel.app) · [💻 Code](https://github.com/viralala/riddlesfortana)
 
 </td>
 </tr>
 <tr>
-<td valign="top">
-
-### 🧚 [Taral](https://taral-beta.vercel.app)
-*Prove you are human. Make it fun.* CAPTCHA reimagined as a narrated fairytale: 13 challenge types, a humanity score and a live leaderboard.
-
-`Next.js 15` `Supabase` `ElevenLabs`
-<br/>[🌐 Live](https://taral-beta.vercel.app) · [💻 Code](https://github.com/viralala/Taral)
-
-</td>
-<td valign="top">
+<td width="50%" valign="top">
 
 ### 🗣️ [Saṃvāda](https://samvada-ten.vercel.app)
 *Learn a language by speaking it.* Ten conversation-first courses, from Sanskrit to French, each with its own script, palette and type.
@@ -147,71 +87,19 @@ const viral = {
 <br/>[🌐 Live](https://samvada-ten.vercel.app) · [💻 Code](https://github.com/viralala/Samvada)
 
 </td>
-</tr>
-<tr>
-<td valign="top">
+<td width="50%" valign="top">
 
-### ⚡ [WattWay](https://wattway-nu.vercel.app)
-*Find the charger that's actually best, not just closest.* A battery-aware EV route and queue optimiser with 201 passing tests.
+### 🧚 [Taral](https://taral-beta.vercel.app)
+*Prove you are human. Make it fun.* CAPTCHA reimagined as a narrated fairytale: 13 challenge types, a humanity score and a live leaderboard.
 
-`TypeScript` `Express` `Supabase`
-<br/>[🌐 Live](https://wattway-nu.vercel.app) · [💻 Code](https://github.com/viralala/Wattway)
-
-</td>
-<td valign="top">
-
-### 🎶 [Riyaaz](https://riyaaz-three.vercel.app)
-*A practice room for Hindustani classical vocal.* Tanpura, tabla, a swar meter and a practice log; it works offline.
-
-`TypeScript` `PWA` `IndexedDB` `Capacitor`
-<br/>[🌐 Live](https://riyaaz-three.vercel.app)
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 🧩 [Riddle Me This](https://repotemp-taupe.vercel.app) ⭐ 14
-*Three packs. Three lives. One chance.* NLP answer matching, Firebase leaderboards and an AI riddle generator.
-
-`Python` `Flask` `Firebase` `NLP`
-<br/>[🌐 Live](https://repotemp-taupe.vercel.app) · [💻 Code](https://github.com/viralala/riddlesfortana)
-
-</td>
-<td valign="top">
-
-### 🖐️ [Sunshine Music](https://sunshinemusic.vercel.app)
-*Music between your fingers.* Your webcam becomes an instrument: hand landmarks and pinches play chords, with all the sound made in the browser.
-
-`TypeScript` `Hand tracking` `Web Audio`
-<br/>[🌐 Live](https://sunshinemusic.vercel.app)
+`Next.js 15` `Supabase` `ElevenLabs`
+<br/>[🌐 Live](https://taral-beta.vercel.app) · [💻 Code](https://github.com/viralala/Taral)
 
 </td>
 </tr>
 </table>
 
-<details>
-<summary><b>📼 More on the shelf (click to expand)</b></summary>
-<br/>
-
-| Project | What it is |
-|---|---|
-| [Eagle Eye](https://eagle-eye-qc.vercel.app) | QC for electrical cabinets: checks a photo against the engineering drawing |
-| [I T Solutions](https://itspune.in) | Client site and repair tracker for a Pune service shop ([code](https://github.com/viralala/itspune)) |
-| [Poof](https://poof-iota.vercel.app) | Group polls that delete themselves after 24 hours |
-| [Cognito](https://cognito-chi.vercel.app) | Voice-first mental wellness companion on the Gemini Live API |
-| [BioAI](https://asep-sem2.vercel.app) | Genomic intelligence platform on NCBI, UniProt and GWAS data |
-| [Bhav Saathi](https://bhav-saathi-film.vercel.app) | Concept film for the GAVS Hackathon |
-| [Pixels](https://pixels-kohl.vercel.app) | Animated agency site in Next.js, GSAP and Lenis |
-| [Brioso](https://brioso.vercel.app) | A cinematic cafe website built on storytelling |
-| [Mafia Moderator](https://mafia-moderator.vercel.app) | Runs a whole game of Mafia for you |
-| [Drowsiness Detection](https://github.com/viralala/AI-Drowsiness-Detection-System) | Eye tracking with MediaPipe, alerts through an Arduino |
-| [Marginalia](https://github.com/viralala/marginalia) | One human-written line on your lock screen |
-| [viraldhoka](https://github.com/viralala/viraldhoka) | My portfolio: pixel sky, particle story and a shelf of live projects |
-
-</details>
-
-<img src="assets/h-stack.svg" alt="07 · what I build with" width="100%"/>
+<img src="assets/h-stack.svg" alt="06 · what I build with" width="100%"/>
 
 <div align="center">
 
@@ -245,7 +133,7 @@ const viral = {
 
 </div>
 
-<img src="assets/h-stats.svg" alt="08 · github, by the numbers" width="100%"/>
+<img src="assets/h-stats.svg" alt="07 · github, by the numbers" width="100%"/>
 
 <div align="center">
 
@@ -275,7 +163,7 @@ const viral = {
 
 </div>
 
-<img src="assets/h-contact.svg" alt="09 · say hello" width="100%"/>
+<img src="assets/h-contact.svg" alt="08 · say hello" width="100%"/>
 
 <div align="center">
 

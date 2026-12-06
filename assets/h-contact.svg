@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="64" viewBox="0 0 1000 64" role="img" aria-label="09 · say hello"><style>text{font-family:'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="64" viewBox="0 0 1000 64" role="img" aria-label="08 · say hello"><style>text{font-family:'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
 .cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
 </style>
 <rect width="1000" height="64" rx="14" fill="#0B1028" stroke="#2A3470"/>
 <clipPath id="hc"><rect width="1000" height="64" rx="14"/></clipPath>
 <rect clip-path="url(#hc)" x="0" y="60" width="0" height="4" fill="#EC8DB5"><animate attributeName="width" values="0;1000;1000" keyTimes="0;.5;1" dur="4s" repeatCount="indefinite"/><animate attributeName="fill" values="#EC8DB5;#6B95E8;#EC8DB5" dur="8s" repeatCount="indefinite"/></rect>
-<text x="24" y="40" font-size="22" font-weight="800" fill="#EC8DB5">09</text>
+<text x="24" y="40" font-size="22" font-weight="800" fill="#EC8DB5">08</text>
 <text x="70" y="40" font-size="20" fill="#FBF7F2"><tspan fill="#3FC1B0">➜ </tspan>cd ./contact<tspan class="cur" fill="#EC8DB5">_</tspan></text>
 <text x="976" y="40" text-anchor="end" font-size="14" letter-spacing="2" fill="#A9C4F5">SAY HELLO</text>
 </svg>

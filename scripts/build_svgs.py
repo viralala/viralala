@@ -352,12 +352,11 @@ def headers():
         ("whoami", "01", "about me"),
         ("now", "02", "what I'm looking for"),
         ("wins", "03", "hackathon podiums"),
-        ("research", "04", "research & deep dives"),
-        ("impact", "05", "shipped to real users"),
-        ("projects", "06", "selected work"),
-        ("stack", "07", "what I build with"),
-        ("stats", "08", "github, by the numbers"),
-        ("contact", "09", "say hello"),
+        ("impact", "04", "shipped to real users"),
+        ("projects", "05", "selected work"),
+        ("stack", "06", "what I build with"),
+        ("stats", "07", "github, by the numbers"),
+        ("contact", "08", "say hello"),
     ]
     for slug, num, label in items:
         W, H = 1000, 64
